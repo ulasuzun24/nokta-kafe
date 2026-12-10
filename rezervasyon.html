@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nokta Kafe | Masa Rezervasyonu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">☕ Nokta Kafe</a>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="menu.html">Menü</a>
+        <a href="rezervasyon.html" class="active">Rezervasyon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="form-box">
+      <h1>Masa Rezervasyonu</h1>
+      <p>Bilgilerinizi girerek kolayca masa ayırtabilirsiniz.</p>
+
+      <div id="mesajKutusu" class="mesaj" hidden></div>
+
+      <form id="rezervasyonForm" novalidate>
+        <div class="form-group">
+          <label for="adSoyad">Adınız Soyadınız *</label>
+          <input type="text" id="adSoyad" placeholder="Örn: Ulaş Uzun">
+        </div>
+
+        <div class="form-group">
+          <label for="telefon">Telefon Numaranız *</label>
+          <input type="tel" id="telefon" placeholder="05XX XXX XX XX">
+        </div>
+
+        <div class="form-group">
+          <label for="tarih">Tarih *</label>
+          <input type="date" id="tarih">
+        </div>
+
+        <div class="form-group">
+          <label for="kisiSayisi">Kişi Sayısı *</label>
+          <select id="kisiSayisi">
+            <option value="">Seçiniz...</option>
+            <option value="1">1 Kişi</option>
+            <option value="2">2 Kişi</option>
+            <option value="4">4 Kişi</option>
+            <option value="6">6+ Kişi</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn full-btn">Rezervasyonu Tamamla</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nokta Kafe | Ulaş Uzun (251030094) - Web Programlama Final Projesi</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nokta Kafe | Menü</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">☕ Nokta Kafe</a>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="menu.html" class="active">Menü</a>
+        <a href="rezervasyon.html">Rezervasyon</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-title">
+      <h1>Kafe Menümüz</h1>
+      <p>Kategori seçerek ürünleri filtreleyebilirsiniz.</p>
+      <div class="filter-group">
+        <button class="filter-btn active" data-kategori="hepsi">Tümü</button>
+        <button class="filter-btn" data-kategori="kahve">Kahveler</button>
+        <button class="filter-btn" data-kategori="tatli">Tatlılar</button>
+      </div>
+    </section>
+
+    <section id="menuListesi" class="menu-grid">
+      <!-- JavaScript ürünleri buraya ekleyecek -->
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nokta Kafe | Ulaş Uzun (251030094) - Web Programlama Final Projesi</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
