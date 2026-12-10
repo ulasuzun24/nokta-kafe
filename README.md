@@ -7,8 +7,8 @@
 * Ders: Web Programlama
 
 ## 🔗 Proje Bağlantıları
-* **Canlı Web Sitesi:** https://github.com/ulasuzun24/nokta-kafe/
-* **GitHub Deposu:**  https://ulasuzun24.github.io/nokta-kafe/
+* **Canlı Web Sitesi:** https://ulasuzun24.github.io/nokta-kafe/
+* **GitHub Deposu:**  https://github.com/ulasuzun24/nokta-kafe/
 
 ## 📌 Proje Özellikleri
 * **Ana Sayfa (`index.html`):** Kafe tanıtımı ve hızlı yönlendirme butonları.
